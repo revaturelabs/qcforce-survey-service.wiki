@@ -1,4 +1,4 @@
-# Welcome to the QCforce survey service page!
+# Welcome to the QCforce Survey Service page!
 
 ## Survey Service
 
