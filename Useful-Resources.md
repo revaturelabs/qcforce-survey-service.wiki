@@ -4,4 +4,4 @@
 ## RabbitMQ
    * [RabbitMQ Website](https://www.rabbitmq.com/)
 ## Docker
-   * [Deploying the Sync Service](https://docs.docker.com/get-docker/)
+   * [Deploying the Survey Service](https://docs.docker.com/get-docker/)
