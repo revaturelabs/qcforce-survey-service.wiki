@@ -1,4 +1,3 @@
-* Automated distribution survey to all active associates from Revature
-* Ability to analyze the answer to the survey question
-* Converting results to the numeric weights
-* Getting messages from SyncService by using RabbitMQ 
+   * Automated email distribution for sending out surveys to all active training associates at Revature.
+   * Ability to perform statistical analyses of the survey and batch data.
+   * Converting results to numeric weights.
