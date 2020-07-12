@@ -18,7 +18,7 @@
     * **mongodb**: the driver class name for the relational database being used
       * **uri**: the Mongo database URI. When set, host and port are ignored.
       * **database**: the Mongo database name.
-* **mail** (used for sending out emails using mailtrap.io): Note that this method was not used at all for sending out email notifications
+* **mail** (used for sending out emails using mailtrap.io): **This method wasn't used at all for sending out email notifications**
     * **protocol**: smtp
     * **host**: ${mail_host}
     * **port**: ${mail_port}
